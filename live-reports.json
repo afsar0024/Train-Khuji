@@ -1,0 +1,38 @@
+{
+  "suborno-702": {
+    "trainId": "suborno-702",
+    "lat": 23.79336,
+    "lng": 90.40562,
+    "delayMinutes": 0,
+    "note": "Passenger Live GPS",
+    "source": "LIVE_GPS",
+    "updatedAt": 1798017395113
+  },
+  "ekota-705": {
+    "trainId": "ekota-705",
+    "lat": 23.79313,
+    "lng": 90.40539,
+    "delayMinutes": 20,
+    "note": "Passenger Live GPS",
+    "source": "LIVE_GPS",
+    "updatedAt": 1798017786939
+  },
+  "banalata-791": {
+    "trainId": "banalata-791",
+    "lat": 23.79314,
+    "lng": 90.40528,
+    "delayMinutes": 0,
+    "note": "Passenger Live GPS",
+    "source": "LIVE_GPS",
+    "updatedAt": 1798021299417
+  },
+  "suborno-701": {
+    "trainId": "suborno-701",
+    "lat": 23.78769,
+    "lng": 90.38706,
+    "delayMinutes": 0,
+    "note": "Passenger Live GPS",
+    "source": "LIVE_GPS",
+    "updatedAt": 1798034341957
+  }
+}
